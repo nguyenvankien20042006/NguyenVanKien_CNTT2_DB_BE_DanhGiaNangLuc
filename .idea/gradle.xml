@@ -5,6 +5,11 @@
       <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$/cinemabox" />
         <option name="gradleJvm" value="22" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/cinemabox" />
+          </set>
+        </option>
       </GradleProjectSettings>
     </option>
   </component>
